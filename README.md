@@ -1,39 +1,49 @@
 # MYH Mail Otomasyon Paneli
 
-Fırat Üniversitesi Milli Yetkinlik Hamlesi topluluğu için hazırlanmış mail paneli. Core team başvurularının sonuçlarını ve etkinlik maillerini tek yerden yönetir.
+Fırat Üniversitesi Milli Yetkinlik Hamlesi topluluğu için geliştirdiğim mail otomasyonu ve onu yönettiğim, yerelde çalışan arayüz.
+
+Core team başvurularının sonuçlarını tek tek mail yazarak duyurmak yerine bu işi otomatikleştirdim. Kararı arayüzden veriyorum, otomasyon her kişinin mailini adıyla ve komitesiyle hazırlayıp kendi adresine gönderiyor. Etkinlik maillerini de aynı yerden yolluyorum.
 
 **Tasarlayan ve geliştiren:** [Bedirhanmete](https://github.com/Bedirhanmete)
 
-> Bu depo yalnızca tanıtım içindir. Kaynak kod paylaşılmaz. Görüntülerdeki kişiler ve adresler uydurmadır.
+> Bu depoyu projeyi tanıtmak için açtım, kaynak kodunu paylaşmıyorum. Görüntülerdeki kişiler ve adresler uydurmadır.
 
 ![Kişiler ekranı: başvurular, kararlar ve kişiye gidecek mail](gorseller/kisiler.jpg)
 
-## Neler yapıyor
+## Nasıl çalışıyor
 
-- **Başvurular:** Form yanıtlarını tablodan alır. Kabul, red ve komite seçimi tek ekrandan, istenirse toplu yapılır.
-- **Kişiye özel kart:** Kabul edilen herkesin adı ve komitesi kart tasarımına yazılır, kart mailin içinde ve PDF olarak gider.
-- **Mail şablonları:** Kabul, red, etkinlik daveti, hatırlatma ve teşekkür mailleri düzenlenir. Mailin son hali yazarken görünür.
-- **Alıcı listeleri:** Her etkinlik mailinin kendi listesi vardır. Aynı şablon aynı adrese ikinci kez gitmez.
-- **Güvenli gönderim:** Önce örnek mail gelir, onaydan sonra herkese tek tek gönderilir. Bağlantı koparsa kimin durumunun belirsiz kaldığı gösterilir.
-- **Yerel çalışma:** Panel yalnızca kurulu olduğu bilgisayardan açılır. Başvurular o bilgisayarda durur, mail şifresi şifrelenerek saklanır.
+1. Form yanıtlarını tablodan arayüze aktarıyorum.
+2. Herkese kabul ya da red veriyor, kabul edilenlerin komitesini seçiyorum.
+3. Otomasyon her kişinin mailini hazırlıyor, kabul edilenlere adı ve komitesi yazılı bir kart üretiyor.
+4. Önce kendime örnek mail gönderip kontrol ediyorum.
+5. Onayladığımda mailler sırayla, herkesin kendi adresine gidiyor.
 
-## Ekranlar
+## Otomasyonda neler var
 
-**Mail şablonları**
+- **Kişiye özel mail:** İsim, komite ve etkinlik bilgileri metindeki yerlerine kendiliğinden yazılıyor.
+- **Kişiye özel kart:** Kart hem mailin içinde görünüyor hem PDF olarak ekleniyor.
+- **Tekrar koruması:** Maili gitmiş birine aynı mail ikinci kez gitmiyor.
+- **Hata takibi:** Gönderilemeyen mailleri gösteriyor. Bağlantı koparsa gidip gitmediği belli olmayan kişiyi ayrıca işaretliyor.
+
+## Arayüzde neler var
+
+Arayüzü tarayıcıda açılacak ama yalnızca kendi bilgisayarımda çalışacak şekilde yaptım. Başvurular bilgisayarımda duruyor, mail şifresini şifreleyerek saklıyorum.
+
+**Mail şablonları:** Kabul, red, davet, hatırlatma ve teşekkür maillerini buradan yönetiyorum.
 
 ![Core team ve etkinlik şablonlarının listesi](gorseller/sablonlar.jpg)
 
-**Etkinlik maili ve önizlemesi**
+**Canlı önizleme:** Metni yazarken mailin son halini yanında görüyorum.
 
 ![Etkinlik bilgileri, mail metni ve canlı önizleme](gorseller/etkinlik-maili.jpg)
 
-**Alıcılar ve gönderim**
+**Alıcılar ve gönderim:** Her etkinlik mailinin kendi listesi var, kime gittiğini tek tek görebiliyorum.
 
 ![Alıcı listesi ve her kişinin gönderim durumu](gorseller/alicilar.jpg)
 
-## Kullanılan teknolojiler
+## Kullandığım teknolojiler
 
-Node.js, HTML, CSS ve JavaScript. Mailler SMTP ile gönderilir, kartlar sunucu tarafında çizilir.
+Otomasyon için Node.js, arayüz için HTML, CSS ve JavaScript kullandım. Mailler SMTP ile gidiyor.
 
 ## Haklar
 
