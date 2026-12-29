@@ -2,6 +2,8 @@
 
 Fırat Üniversitesi Milli Yetkinlik Hamlesi topluluğu için hazırlanmış mail paneli. Core team başvurularının sonuçlarını ve etkinlik maillerini tek yerden yönetir.
 
+**Tasarlayan ve geliştiren:** [Bedirhanmete](https://github.com/Bedirhanmete)
+
 > Bu depo yalnızca tanıtım içindir. Kaynak kod paylaşılmaz. Görüntülerdeki kişiler ve adresler uydurmadır.
 
 ![Kişiler ekranı: başvurular, kararlar ve kişiye gidecek mail](gorseller/kisiler.jpg)
@@ -35,4 +37,4 @@ Node.js, HTML, CSS ve JavaScript. Mailler SMTP ile gönderilir, kartlar sunucu t
 
 ## Haklar
 
-Tüm hakları saklıdır. Bu depodaki yazı ve görseller izinsiz kullanılamaz, kopyalanamaz ya da dağıtılamaz. Kurum ve topluluk logoları sahiplerine aittir.
+© 2026 Bedirhanmete. Tüm hakları saklıdır. Bu depodaki yazı ve görseller izinsiz kullanılamaz, kopyalanamaz ya da dağıtılamaz. Kurum ve topluluk logoları sahiplerine aittir.
