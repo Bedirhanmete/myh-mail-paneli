@@ -1,4 +1,4 @@
-# MYH Mail Paneli
+# MYH Mail Otomasyon Paneli
 
 Fırat Üniversitesi Milli Yetkinlik Hamlesi topluluğu için hazırlanmış mail paneli. Core team başvurularının sonuçlarını ve etkinlik maillerini tek yerden yönetir.
 
